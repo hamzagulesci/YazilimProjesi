@@ -1,0 +1,175 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1a1a2e;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e94560;
+    text-decoration: none;
+}
+.navbar nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 15px;
+    transition: color .2s;
+}
+.navbar nav a:hover { color: #e94560; }
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px 50px;
+}
+.hero h1 { font-size: 36px; margin-bottom: 10px; }
+.hero p  { font-size: 16px; color: #aaa; }
+
+/* CONTAINER */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* KİTAP GRID */
+.section-title {
+    text-align: center;
+    margin: 40px 0 24px;
+    font-size: 26px;
+    color: #1a1a2e;
+}
+.kitap-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    padding-bottom: 50px;
+}
+.kitap-kart {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    transition: transform .2s, box-shadow .2s;
+    display: flex;
+    flex-direction: column;
+}
+.kitap-kart:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+
+.kitap-kart img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: #e0e0e0;
+}
+.kitap-kart .kart-icerik { padding: 16px; flex: 1; display: flex; flex-direction: column; }
+.kitap-kart .baslik { font-size: 15px; font-weight: bold; margin-bottom: 4px; }
+.kitap-kart .yazar  { font-size: 13px; color: #777; margin-bottom: 10px; }
+.kitap-kart .fiyat  { font-size: 18px; color: #e94560; font-weight: bold; margin-top: auto; }
+.kitap-kart .kategori-badge {
+    display: inline-block;
+    background: #f0f0f0;
+    color: #555;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+/* BUTONLAR */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    transition: background .2s;
+}
+.btn:hover { background: #c73652; }
+.btn-green  { background: #27ae60; }
+.btn-green:hover { background: #1e8449; }
+.btn-red    { background: #e74c3c; }
+.btn-red:hover   { background: #c0392b; }
+.btn-blue   { background: #2980b9; }
+.btn-blue:hover  { background: #1f618d; }
+
+/* FOOTER */
+footer {
+    background: #1a1a2e;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* ADMIN PANEL */
+.admin-wrap { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+.admin-wrap h2 { margin-bottom: 20px; color: #1a1a2e; border-bottom: 2px solid #e94560; padding-bottom: 8px; }
+
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; margin-bottom: 4px; font-weight: bold; font-size: 14px; }
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.form-box {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    margin-bottom: 30px;
+}
+
+/* TABLO */
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+th { background: #1a1a2e; color: white; padding: 12px; font-size: 13px; }
+td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; font-size: 13px; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #fafafa; }
+
+/* GİRİŞ FORMU */
+.login-box {
+    max-width: 380px;
+    margin: 100px auto;
+    background: white;
+    padding: 36px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.12);
+}
+.login-box h2 { text-align: center; margin-bottom: 24px; color: #1a1a2e; }
+
+.alert { padding: 12px; border-radius: 6px; margin-bottom: 16px; font-size: 14px; }
+.alert-success { background: #d4edda; color: #155724; }
+.alert-danger   { background: #f8d7da; color: #721c24; }
+
+/* SEPETİ GÖSTER BADGE */
+.sepet-badge {
+    background: #e94560;
+    color: white;
+    border-radius: 50%;
+    padding: 1px 6px;
+    font-size: 12px;
+    margin-left: 4px;
+}
